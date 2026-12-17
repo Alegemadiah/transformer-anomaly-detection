@@ -1,0 +1,50 @@
+{
+  "paper_table4_SGCC": {
+    "precision": 0.939,
+    "recall": 0.963,
+    "f1": 0.951,
+    "accuracy": 0.956
+  },
+  "reproduced_SGCC": {
+    "roc_auc": 0.9587,
+    "at_fpr_0.5_percent": {
+      "operating_point": "FPR=0.5%",
+      "threshold": 0.990761,
+      "actual_fpr": 0.004773,
+      "precision": 0.9938,
+      "recall": 0.7698,
+      "f1": 0.8676,
+      "accuracy": 0.8826,
+      "tp": 5958,
+      "fp": 37,
+      "fn": 1782,
+      "tn": 7715
+    },
+    "at_fpr_5_percent": {
+      "operating_point": "FPR=5.0%",
+      "threshold": 0.81836,
+      "actual_fpr": 0.049923,
+      "precision": 0.9439,
+      "recall": 0.8412,
+      "f1": 0.8896,
+      "accuracy": 0.8957,
+      "tp": 6511,
+      "fp": 387,
+      "fn": 1229,
+      "tn": 7365
+    },
+    "at_threshold_0.5": {
+      "operating_point": "Threshold=0.5",
+      "threshold": 0.5,
+      "actual_fpr": 0.114551,
+      "precision": 0.8856,
+      "recall": 0.8884,
+      "f1": 0.887,
+      "accuracy": 0.8869,
+      "tp": 6876,
+      "fp": 888,
+      "fn": 864,
+      "tn": 6864
+    }
+  }
+}
