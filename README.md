@@ -38,20 +38,33 @@ Experiments are conducted on two public benchmarks. Due to file size and licensi
 ## Repository Structure
 
 ```text
-transformer-anomaly-detection-sgcc-lead1/
+transformer-anomaly-detection/
 ├── .gitignore
 ├── README.md
 ├── requirements.txt
 ├── src/
-│   ├── prepare_sgcc.py               # SGCC preprocessing & 80/20 split generator
-│   ├── train_weekly_transformer.py   # Transformer training pipeline (SGCC)
-│   ├── train_lead1.py                # Transformer training pipeline (LEAD1.0)
-│   ├── full_res.py                   # Full-resolution evaluation script
-│   ├── plot_ablation.py              # Generates ablation study plots
-│   └── plot_roc_pr.py                # Generates ROC and PR curves
+│   ├── prepare_sgcc.py                               # SGCC preprocessing & 80/20 split generator
+│   ├── train_weekly_transformer.py                   # Transformer training pipeline (SGCC)
+│   ├── train_lead1.py                                # Transformer training pipeline (LEAD1.0)
+│   ├── full_res.py                                   # Full-resolution evaluation script
+│   ├── plot_ablation.py                              # Generates ablation study plots
+│   └── plot_roc_pr.py                                # Generates ROC and PR curves
 ├── data/
-│   └── README.md                     # Instructions for downloading datasets
-├── results/                          # Lightweight evaluation logs & metrics
+│   └── README.md                                     # Instructions for downloading datasets
+├── Results/
+│   ├── fullres_lead1_table4_20261214_212152/
+│   │   ├── lead1_results.json                        # LEAD1.0 evaluation metrics
+│   │   └── test_predictions.csv                      # LEAD1.0 test set predictions
+│   └── fullres_paper_table4_20261214_211322/
+│       ├── table4_comparison.json                    # SGCC evaluation & Table 4 comparison
+│       └── test_predictions.csv                      # SGCC test set predictions
 └── figures/
-    ├── figure5_ablation_performance.png
-    └── pure_empirical_roc_pr.png
+    ├── figure5_ablation_performance.png              # Ablation study visualization
+    └── pure_empirical_roc_pr.png                     # ROC & PR curves visualization
+---
+
+## Author
+
+**Mehdi Ahmadi**  
+- **GitHub:** [@madmadiah](https://github.com/madmadiah)  
+- **Telegram:** [@alegemadiah](https://t.me/alegemadiah)
