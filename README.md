@@ -152,5 +152,5 @@ If you find this implementation or the original methodology useful, please cite 
 ## Author
 
 **Mehdi Ahmadi**  
-- **GitHub:** [@madmadiah](https://github.com/madmadiah)  
+- **GitHub:** [@alegemadiah](https://github.com/alegemadiah)  
 - **Telegram:** [@alegemadiah](https://t.me/alegemadiah)
